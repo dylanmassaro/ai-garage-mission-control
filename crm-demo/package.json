@@ -1,0 +1,12 @@
+{
+  "name": "ed-haro-crm-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "check": "node --check dist/app.js && node --check dist/model.js && node --check dist/sorting.js && node --check dist/email.js && node --check dist/dashboard.js && node --check dist/team.js",
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/version-assets.mjs"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.tar.gz
+*.tar
+*.log
+.env
+.env.*
+.openai/
+.aws/
+*.xlsx
